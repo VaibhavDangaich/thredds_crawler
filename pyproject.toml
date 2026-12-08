@@ -7,7 +7,7 @@ requires = [
 
 [project]
 name = "thredds-crawler"
-description = "Python interface for ERDDAPA Python library for crawling THREDDS servers"
+description = "A Python library for crawling THREDDS servers"
 readme = "README.md"
 license = { file = "LICENSE.txt" }
 maintainers = [
@@ -31,6 +31,9 @@ dependencies = [
   "pytz",
   "requests",
 ]
+urls.documentation = "https://ioos.github.io/thredds_crawler"
+urls.homepage = "https://github.com/ioos/thredds_crawler"
+urls.repository = "https://github.com/ioos/thredds_crawler"
 
 [dependency-groups]
 dev = [
@@ -38,9 +41,6 @@ dev = [
   "prek",
   "pytest",
 ]
-urls.documentation = "https://ioos.github.io/thredds_crawler"
-urls.homepage = "https://github.com/ioos/thredds_crawler"
-urls.repository = "https://github.com/ioos/thredds_crawler"
 
 [tool.setuptools]
 packages = [
